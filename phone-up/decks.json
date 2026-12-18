@@ -31,11 +31,12 @@
     {
       "id": "holiday_season",
       "order": 5,
-      "isFree": false,
+      "isFree": true,
       "badge": "limited",
       "icon": "🎄",
       "category": "party",
       "pack": "phone_up_pack_party",
+      "family": true,
       "from": "2026-11-25",
       "until": "2027-01-08",
       "words": [
